@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: LaxOS
+Label: LaxOS
+Architecture: amd64
+Description: Pacotes do LaxOS (Debian 13 trixie)

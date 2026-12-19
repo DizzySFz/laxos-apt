@@ -1,0 +1,51 @@
+# Publica o repositório APT (dists/, pool/, laxos.asc) no GitHub Pages.
+# Os arquivos já chegam assinados: a chave privada nunca entra aqui.
+name: Publicar APT no Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# só o necessário para publicar no Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# uma publicação por vez; a nova espera a anterior terminar
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Conferir assinaturas antes de publicar
+        run: |
+          set -eu
+          gpg --batch --import laxos.asc
+          for d in dists/*/; do
+            gpg --batch --verify "$d/InRelease"
+            gpg --batch --verify "$d/Release.gpg" "$d/Release"
+          done
+      - name: Montar o site
+        run: |
+          set -eu
+          mkdir -p _site
+          cp -r dists pool laxos.asc index.html _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

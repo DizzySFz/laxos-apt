@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: LaxOS
+Label: LaxOS
+Suite: stable
+Codename: trixie
+Date: Sat, 19 Dec 2026 15:57:34 UTC
+Architectures: amd64
+Components: main previous
+Description: Pacotes do LaxOS (Debian 13 trixie)
+MD5Sum:
+ 549c8858583ecb5a84b05e542643b79b 8455 main/binary-amd64/Packages
+ b5b27a47da4739f1e55fb21ba527d89e 3295 main/binary-amd64/Packages.gz
+ 0e027a970abe7d572ac6c1c89fae66b7 128 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 previous/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 previous/binary-amd64/Packages.gz
+ 95e96cac16d604ef2a4584f28885fcc0 132 previous/binary-amd64/Release
+SHA1:
+ c549033662767cebfb1a70881ea6f7b4499ea604 8455 main/binary-amd64/Packages
+ b062aee09212eed881efa368cc7e2eb964a32892 3295 main/binary-amd64/Packages.gz
+ 3106bb011af49dd86f808ed3ad1f3d99588c1d9a 128 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 previous/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 previous/binary-amd64/Packages.gz
+ c03f694c09c9638a53decede880199fa1bed7056 132 previous/binary-amd64/Release
+SHA256:
+ a01f917e1e3332c0b7c00a2d88629feda5664d0b0f298c8abdfd0f47a4c7172f 8455 main/binary-amd64/Packages
+ 398a257cdc4e09c42eb5cc515713b1b0783e4d4e5f2fb9683ebd52f4d85b0f15 3295 main/binary-amd64/Packages.gz
+ d1d8b598aef931fdb76473e12997a9063ba3c1693c38f97a1e4c39a84ff9a742 128 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 previous/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 previous/binary-amd64/Packages.gz
+ b9d03e0686ded6e8ea8f259f40b1058b2390dd520bc950baaed4a175ae433ede 132 previous/binary-amd64/Release
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTMws59R2WBSk2Ux4B0dYBdmF5SSgUCayapcAAKCRB0dYBdmF5S
+SnnUAP9LD/eW4+6fSi+sgFb7zA/r/OYk5NULpPGKwKKt2Ssl6wEA0fZkeVpXpk2+
+86LWG8GX51xdpO1RmUDRxAkS2cst0gc=
+=EnqX
+-----END PGP SIGNATURE-----

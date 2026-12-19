@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repositório APT do LaxOS</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1.2rem;color:#1d1d1f;background:#f6f6f7}
+code,pre{font:14px ui-monospace,monospace}pre{background:#fff;border:1px solid #ddd;border-radius:8px;padding:.8rem;overflow-x:auto}
+h1{font-size:1.6rem}a{color:#2f6feb}
+</style>
+</head>
+<body>
+<h1>Repositório APT do LaxOS</h1>
+<p>Pacotes <code>laxos-*</code> do LaxOS (Debian 13 trixie, amd64), assinados. O LaxOS já vem com este repositório configurado. Imagens ISO: <a href="https://github.com/DizzySFz/laxos-apt/releases">Releases</a>.</p>
+<pre>sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSLo /etc/apt/keyrings/laxos.asc https://dizzysfz.github.io/laxos-apt/laxos.asc
+echo "deb [signed-by=/etc/apt/keyrings/laxos.asc] https://dizzysfz.github.io/laxos-apt trixie main" | sudo tee /etc/apt/sources.list.d/laxos.list
+sudo apt update</pre>
+<p>Impressão digital da chave: <code>38BB BB41 8134 A9B9 3735 F4D2 3035 D914 E2D0 79FC</code></p>
+</body>
+</html>
