@@ -1,5 +1,5 @@
 Package: laxos-apps
-Version: 0.8.0
+Version: 0.8.1
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 18670
@@ -7,11 +7,11 @@ Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpackagekitqt6-1 (>= 1.1.1), lib
 Recommends: pipewire-bin, wireplumber, network-manager, bluez, rfkill
 Priority: optional
 Section: x11
-Filename: pool/previous/l/laxos-apps/laxos-apps_0.8.0_amd64.deb
-Size: 1859604
-SHA256: 0c3e295627e536a53cb4e014bd9a1b1e38ba1b3d34d203f3b53e052931c1b2f7
-SHA1: 3c50babcc4f4c689f4d62d5e300fb57c0dd459f6
-MD5sum: 37764a48e6be55f6bf2557856bc08032
+Filename: pool/previous/l/laxos-apps/laxos-apps_0.8.1_amd64.deb
+Size: 1857824
+SHA256: 3d7a0b7c313eb1c81594e618a941bd60d86b594d27da8f74c290fbd8a12eab5d
+SHA1: ec080e86586ad5b0d013eb11c03d32f764bbfa23
+MD5sum: 3f1bc6dcff0127cfbfb31b1f964161e7
 Description: LaxOS apps: Configurações, Arquivos and the everyday apps
  Terminal, Texto, Imagens, Calculadora, Relógio, Notas, Calendário, Monitor
  do Sistema, Captura de Tela, Gravação de Tela, Loja (official Debian
@@ -26,18 +26,18 @@ Description: LaxOS apps: Configurações, Arquivos and the everyday apps
 
 Package: laxos-installer
 Source: laxos-apps
-Version: 0.8.0
+Version: 0.8.1
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 1166
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), laxos-apps (= 0.8.0), pkexec, polkitd, util-linux, fdisk, dosfstools, e2fsprogs, cryptsetup, cryptsetup-initramfs, squashfs-tools, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, os-prober
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), laxos-apps (= 0.8.1), pkexec, polkitd, util-linux, fdisk, dosfstools, e2fsprogs, cryptsetup, cryptsetup-initramfs, squashfs-tools, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, os-prober
 Priority: optional
 Section: x11
-Filename: pool/previous/l/laxos-apps/laxos-installer_0.8.0_amd64.deb
-Size: 284124
-SHA256: a214ffe3588ef0d7822c0e2e6866b793dc58082dbd3b8b4f6f3f5821a3f1520a
-SHA1: 9bd8c5bfaf76528227b0b4916a3324d357e6b973
-MD5sum: 9ec1815915548dd464ea76d8014b6f2b
+Filename: pool/previous/l/laxos-apps/laxos-installer_0.8.1_amd64.deb
+Size: 284472
+SHA256: 15ef43b858a7520a735c2d1d5b4ae14b0d1c946171ab8aeac7dac2197007311a
+SHA1: 5793672c215475c9d960494aa2294b456b4c291c
+MD5sum: 2d312f50a3da725bd9e08d83366211ea
 Description: LaxOS installer (live system only)
  Graphical installer (laxos-instalador) and its engine, which runs as root
  through polkit and writes nothing without a typed confirmation. Removed

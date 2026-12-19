@@ -2,28 +2,28 @@ Origin: LaxOS
 Label: LaxOS
 Suite: stable
 Codename: trixie
-Date: Sat, 19 Dec 2026 16:12:51 UTC
+Date: Sat, 19 Dec 2026 17:51:12 UTC
 Architectures: amd64
 Components: main previous
 Description: Pacotes do LaxOS (Debian 13 trixie)
 MD5Sum:
- 6761e10a6acb5d44108cf4de9482c12d 8455 main/binary-amd64/Packages
- 0a71a76698a74f22fcc5fc837aee6b40 3303 main/binary-amd64/Packages.gz
+ 4247a1abd0d58decf5bbc41e78be257a 8455 main/binary-amd64/Packages
+ efabb98b3f2543a6aaa8fb78e4c069d4 3298 main/binary-amd64/Packages.gz
  0e027a970abe7d572ac6c1c89fae66b7 128 main/binary-amd64/Release
- f09f77a1a6ae6b79cf02c08e33a3f11d 3080 previous/binary-amd64/Packages
- d48794d85a9601b28bf8ccbe99f9f51a 1490 previous/binary-amd64/Packages.gz
+ 40ae72a3bdca371c07c2865cf998f278 3080 previous/binary-amd64/Packages
+ 1599e8e8e9a374c9659edc78ebcd3cb5 1487 previous/binary-amd64/Packages.gz
  95e96cac16d604ef2a4584f28885fcc0 132 previous/binary-amd64/Release
 SHA1:
- 6922e8d1a172380158db4e562146f813025e1186 8455 main/binary-amd64/Packages
- 9ad08b113652911ca0ae8c602f06c86f71777a31 3303 main/binary-amd64/Packages.gz
+ 75324eebfb608de4dd8e3ddf14f0b1a81465f3a3 8455 main/binary-amd64/Packages
+ 7f8d0b9e560459db06b6d90bbf42b8edd06b194a 3298 main/binary-amd64/Packages.gz
  3106bb011af49dd86f808ed3ad1f3d99588c1d9a 128 main/binary-amd64/Release
- 680a7359407636f2cc267865bd40340edf28b570 3080 previous/binary-amd64/Packages
- 8308f97f19468b71452eda0a28559724fdda0c8c 1490 previous/binary-amd64/Packages.gz
+ bf1c11b19651e9442ee5f3bdba9114a235df96ae 3080 previous/binary-amd64/Packages
+ ba76a53e6d199671b1cc46723cbeb4a90f087a68 1487 previous/binary-amd64/Packages.gz
  c03f694c09c9638a53decede880199fa1bed7056 132 previous/binary-amd64/Release
 SHA256:
- a38531541aae26f288be6bc34fb0f7d16bcd6d7a09f6b18fb4d848c459c0b44b 8455 main/binary-amd64/Packages
- 95a35747965f4f2a5c066f8cc2529f316b712208a01184948c96ee84e5a2cf04 3303 main/binary-amd64/Packages.gz
+ 15b7e4499f665c88336670ffb3c344cd39adcd37fec2e4425a6e59e33a6ad8f2 8455 main/binary-amd64/Packages
+ 55bcb00a194310d7e81246366c7d4de6d70514f73df813eaa13a5efaede5a6e3 3298 main/binary-amd64/Packages.gz
  d1d8b598aef931fdb76473e12997a9063ba3c1693c38f97a1e4c39a84ff9a742 128 main/binary-amd64/Release
- 67b7a52680872b5e1e63cb5a84f05fa9724f06f7e17e2e31a16db5ee2b0eff39 3080 previous/binary-amd64/Packages
- 2e3342d8f12fe107ea5dbbae4552df56f41ff4a28b4cc87342fee43c44a786d1 1490 previous/binary-amd64/Packages.gz
+ 028220b463c1f6edfdf3d26bdabb0e8250b92dd02bdd1fd4cda3fb0bc1430155 3080 previous/binary-amd64/Packages
+ 285115369a286071a60d7a698dc6805b65ad6719e32915dc7fc397a9bfc43a7a 1487 previous/binary-amd64/Packages.gz
  b9d03e0686ded6e8ea8f259f40b1058b2390dd520bc950baaed4a175ae433ede 132 previous/binary-amd64/Release
