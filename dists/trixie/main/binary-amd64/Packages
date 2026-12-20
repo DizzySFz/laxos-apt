@@ -134,18 +134,18 @@ Description: LaxOS shell (top bar, dock, menus, control center)
  Every option is read from the LaxOS settings and applied live.
 
 Package: laxos-wm
-Version: 0.6.2
+Version: 0.6.3
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 243
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.12.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libsystemd0 (>= 237), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), procps, xwayland, fonts-inter, laxos-artwork, libpam-runtime
 Priority: optional
 Section: x11
-Filename: pool/main/l/laxos-wm/laxos-wm_0.6.2_amd64.deb
-Size: 78932
-SHA256: e67fd5216ab16a74c3377e3b8995a6777b73df7c3fb31a4e9cf078e77b00eae6
-SHA1: d321143e2c79b60da8ba21c8263a1e84a82aa1a4
-MD5sum: 29f5185c3382e1334064a1dbd723cdda
+Filename: pool/main/l/laxos-wm/laxos-wm_0.6.3_amd64.deb
+Size: 79236
+SHA256: 31492e4b37d22525d6ee9e9e2be44485e4c24a889932cf14842181e6ce6679ae
+SHA1: 01005d9a00b6e2a60cd5125844dba6a47291b815
+MD5sum: 139a8327dbd367e422ee5e805e77cc96
 Description: LaxOS Wayland compositor
  Own Wayland compositor of the LaxOS desktop, built on the wlroots library:
  window frames with the three buttons on the left, shadows, move and resize,
