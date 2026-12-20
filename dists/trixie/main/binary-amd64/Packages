@@ -115,18 +115,18 @@ Description: LaxOS desktop session and login screen setup
  greetd to show the LaxOS login screen on boot.
 
 Package: laxos-shell
-Version: 0.6.0
+Version: 0.6.1
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
-Installed-Size: 2219
+Installed-Size: 2259
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), qt6-declarative-private-abi (= 6.8.2), qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qt-labs-folderlistmodel, qt6-svg-plugins, xdg-utils, xdg-user-dirs, laxos-artwork (>= 0.6.0), laxos-wm (>= 0.4.0), fonts-inter, dbus-user-session
 Priority: optional
 Section: x11
-Filename: pool/main/l/laxos-shell/laxos-shell_0.6.0_amd64.deb
-Size: 493476
-SHA256: b6df936a1454eccdab0d63f049d1928b6998f48592f10fe9b01e0cd415ed478d
-SHA1: 1e07370e38b4db265cb547c40fe904e44462e1e6
-MD5sum: b90b46e9adb92cb311c1d99cfd915e14
+Filename: pool/main/l/laxos-shell/laxos-shell_0.6.1_amd64.deb
+Size: 502004
+SHA256: 920147d17555978c3e56a2ed0e1a30030e9c847cff54dc4267cd709eecb90f9c
+SHA1: 5ddc1b0cc33929e46e6695f9c8b0d38a7ca2d5b7
+MD5sum: ee8d7add21ddf0a02471a0974ec4e404
 Description: LaxOS shell (top bar, dock, menus, control center)
  Desktop shell of LaxOS written in Qt 6/QML: translucent top bar with the
  LaxOS menu, the active app and the clock; dock with magnification, pinned
@@ -134,18 +134,18 @@ Description: LaxOS shell (top bar, dock, menus, control center)
  Every option is read from the LaxOS settings and applied live.
 
 Package: laxos-wm
-Version: 0.6.0
+Version: 0.6.1
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 242
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.12.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libsystemd0 (>= 237), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), procps, xwayland, fonts-inter, laxos-artwork, libpam-runtime
 Priority: optional
 Section: x11
-Filename: pool/main/l/laxos-wm/laxos-wm_0.6.0_amd64.deb
-Size: 76956
-SHA256: 222d044534fe607726d52049c353a339c3966d607b2c2bf8dde66446332930a6
-SHA1: f3d6eaf91c3fe669cccc8dbd6e44755d8cf2c9ec
-MD5sum: 45f17ba5d7d1b4dd126aa53a9efde6be
+Filename: pool/main/l/laxos-wm/laxos-wm_0.6.1_amd64.deb
+Size: 78300
+SHA256: 8d5163c4282ba976aebc46876c2049cba8b97056e3a6bbf8da885bbc7b2ecdc8
+SHA1: df952b3904710a0a2200ba7b04a3c5be6a70f863
+MD5sum: e867396776aa51638619a0f394fde845
 Description: LaxOS Wayland compositor
  Own Wayland compositor of the LaxOS desktop, built on the wlroots library:
  window frames with the three buttons on the left, shadows, move and resize,
