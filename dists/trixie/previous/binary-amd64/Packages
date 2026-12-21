@@ -1,17 +1,17 @@
 Package: laxos-apps
-Version: 0.10.0
+Version: 0.11.0
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
-Installed-Size: 18427
+Installed-Size: 18864
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qt-labs-folderlistmodel, qt6-wayland, qt6-svg-plugins, qml6-module-qtmultimedia, qml6-module-qtlocation, qt6-location-plugins, qml6-module-qtpositioning, shared-mime-info, xdg-utils, xdg-user-dirs, polkitd, fonts-inter, libnotify-bin, fonts-jetbrains-mono, grim, slurp, wf-recorder, packagekit, laxos-artwork (>= 0.5.0)
 Recommends: pipewire-bin, wireplumber, network-manager, bluez, rfkill
 Priority: optional
 Section: x11
-Filename: pool/previous/l/laxos-apps/laxos-apps_0.10.0_amd64.deb
-Size: 1867728
-SHA256: 4fb65fbace02299e3d1e0fbf0d9ce8b88bd4ecba9a8e1f0a5caf4679f19ae3f5
-SHA1: bd7bdefa595db18d3f56ff13f1540e75ca50be77
-MD5sum: c2826b2cef275abf1a04eb5f28fe6fb5
+Filename: pool/previous/l/laxos-apps/laxos-apps_0.11.0_amd64.deb
+Size: 1927784
+SHA256: cbd69dfeadeaa1f40889bad62a6698ea2a143a981885077f4e522fe63b9aa00e
+SHA1: 9215e98a5c40741b4df1eca1d942c63e7ac5a4c0
+MD5sum: cfe27185697cd6bb7b8f1aa7d2bd9c7e
 Description: LaxOS apps: Configurações, Arquivos and the everyday apps
  Terminal, Texto, Imagens, Calculadora, Relógio, Notas, Calendário, Monitor
  do Sistema, Captura de Tela, Gravação de Tela, Loja (official Debian
@@ -26,17 +26,17 @@ Description: LaxOS apps: Configurações, Arquivos and the everyday apps
 
 Package: laxos-archive-keyring
 Source: laxos-meta
-Version: 0.9.3
+Version: 0.9.4
 Architecture: all
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 18
 Priority: optional
 Section: misc
-Filename: pool/previous/l/laxos-meta/laxos-archive-keyring_0.9.3_all.deb
-Size: 3156
-SHA256: a8006ae5f3914afa0e6dfa7db3fc19c41c2ffd82f0a123156e2dd578284813c4
-SHA1: 95f95836f88334513139e9c4c6c70b12bc2f2d3c
-MD5sum: 5f9d65e8fad5a77703f5c460b0356c18
+Filename: pool/previous/l/laxos-meta/laxos-archive-keyring_0.9.4_all.deb
+Size: 3200
+SHA256: 2c91aaa3bd865122b7f19d76765ad621d0caadbe474f845a75596559e683d1c7
+SHA1: 2543b98870a2060670ca68049f25b622b2689fda
+MD5sum: a677a6d79fd44390353b004de0539881
 Description: LaxOS APT repository and signing key
  Adds the LaxOS APT repository (https://dizzysfz.github.io/laxos-apt) with
  its public signing key in /etc/apt/keyrings/laxos.asc; the source is limited
@@ -61,18 +61,18 @@ Description: LaxOS artwork: icons, cursor, wallpapers and design tokens
 
 Package: laxos-desktop
 Source: laxos-meta
-Version: 0.9.3
+Version: 0.9.4
 Architecture: all
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 10
-Depends: laxos-wm (>= 0.7.0), laxos-shell (>= 0.8.0), laxos-apps (>= 0.10.0), laxos-artwork (>= 0.9.0), laxos-session (>= 0.5.0), laxos-archive-keyring
+Depends: laxos-wm (>= 0.8.0), laxos-shell (>= 0.9.0), laxos-apps (>= 0.11.0), laxos-artwork (>= 0.9.0), laxos-session (>= 0.5.0), laxos-archive-keyring
 Priority: optional
 Section: metapackages
-Filename: pool/previous/l/laxos-meta/laxos-desktop_0.9.3_all.deb
-Size: 2192
-SHA256: 66f34dcb3756507e734507131aff36a6d1ed77715ed1f7a02dc9f05552a5d2d3
-SHA1: 8999d841c056fdaf1913b6477e9694bc04614988
-MD5sum: bbb4ca37bf5871953a10bd0e7a18a63b
+Filename: pool/previous/l/laxos-meta/laxos-desktop_0.9.4_all.deb
+Size: 2228
+SHA256: ad481c3f0aa0a2082ff1e03a37078b26736aca54768b79dd69c60b80e1c760b8
+SHA1: e1563b8005e85cb37df80e3702b2135e76b10c52
+MD5sum: 45fd02a7dd71dde35b6f9ddbb54e0936
 Description: LaxOS desktop (metapackage)
  Installs the whole LaxOS desktop: compositor (laxos-wm), shell (barra, Dock,
  menus, central de controle), the LaxOS apps, the artwork, the session and
@@ -80,18 +80,18 @@ Description: LaxOS desktop (metapackage)
 
 Package: laxos-installer
 Source: laxos-apps
-Version: 0.10.0
+Version: 0.11.0
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
 Installed-Size: 1147
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), laxos-apps (= 0.10.0), pkexec, polkitd, util-linux, fdisk, dosfstools, e2fsprogs, cryptsetup, cryptsetup-initramfs, squashfs-tools, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, os-prober
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), laxos-apps (= 0.11.0), pkexec, polkitd, util-linux, fdisk, dosfstools, e2fsprogs, cryptsetup, cryptsetup-initramfs, squashfs-tools, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, os-prober
 Priority: optional
 Section: x11
-Filename: pool/previous/l/laxos-apps/laxos-installer_0.10.0_amd64.deb
-Size: 280264
-SHA256: 9f48914e98d5c64bdaba754fbdda33be5529ef782ddcc15c6a3e4f2b3ed0e41b
-SHA1: 00534aa806b1f2997e3f1d44b2ff2ff0814b8217
-MD5sum: 5b55fe456e1faecc3c203b90517c4674
+Filename: pool/previous/l/laxos-apps/laxos-installer_0.11.0_amd64.deb
+Size: 281380
+SHA256: 6420aec356b8ccaaa3b14bdcff14c456336ae2f6b5b99cff10cd5ea08640bc12
+SHA1: ece95657de52b225cbd1aa5e231fcab5dbd44115
+MD5sum: 69d033b2cfc545ab7fd6af35eb65f0aa
 Description: LaxOS installer (live system only)
  Graphical installer (laxos-instalador) and its engine, which runs as root
  through polkit and writes nothing without a typed confirmation. Removed
@@ -117,18 +117,18 @@ Description: LaxOS shell (top bar, dock, menus, control center)
  Every option is read from the LaxOS settings and applied live.
 
 Package: laxos-wm
-Version: 0.7.0
+Version: 0.8.0
 Architecture: amd64
 Maintainer: LaxOS Build <build@laxos.invalid>
-Installed-Size: 247
+Installed-Size: 252
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.12.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libsystemd0 (>= 237), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libxkbcommon0 (>= 0.5.0), procps, xwayland, fonts-inter, laxos-artwork, libpam-runtime
 Priority: optional
 Section: x11
-Filename: pool/previous/l/laxos-wm/laxos-wm_0.7.0_amd64.deb
-Size: 80804
-SHA256: 9682c968ae2a3114ebd852ad7bfe3067602c1b65d5fb8629540cd7a13f26915e
-SHA1: 9e04d83d547bdf8665f16a180814c4c6edd6c9be
-MD5sum: 5669ef49b42d563ae91f220f24aaed02
+Filename: pool/previous/l/laxos-wm/laxos-wm_0.8.0_amd64.deb
+Size: 82884
+SHA256: 1e259fa92a7548cb96944588de04318df35d1de5539ce42cc07589b0eee1cc78
+SHA1: 6caa25c48e96ac576189f7fd588d941df7253042
+MD5sum: b3caae353182713c173e3568efaf02ea
 Description: LaxOS Wayland compositor
  Own Wayland compositor of the LaxOS desktop, built on the wlroots library:
  window frames with the three buttons on the left, shadows, move and resize,
