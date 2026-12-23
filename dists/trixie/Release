@@ -2,27 +2,27 @@ Origin: LaxOS
 Label: LaxOS
 Suite: stable
 Codename: trixie
-Date: Wed, 23 Dec 2026 10:30:21 UTC
+Date: Wed, 23 Dec 2026 14:12:33 UTC
 Architectures: amd64
 Components: main previous
 Description: Pacotes do LaxOS (Debian 13 trixie)
 MD5Sum:
- c088f1f1ac672096692318a930492fcc 8625 main/binary-amd64/Packages
- 33d0284a1c1b3540dfc97df919409a07 3362 main/binary-amd64/Packages.gz
+ ed0ea4934d0210a0e6fbb2e0d86b806f 8633 main/binary-amd64/Packages
+ 440cd2fb07c61169e169dbcff89f7713 3374 main/binary-amd64/Packages.gz
  0e027a970abe7d572ac6c1c89fae66b7 128 main/binary-amd64/Release
  73d5ee12615a9be2bcfc7452df317f3a 7980 previous/binary-amd64/Packages
  81f26473f6934f3e717aaa91256907a3 3146 previous/binary-amd64/Packages.gz
  95e96cac16d604ef2a4584f28885fcc0 132 previous/binary-amd64/Release
 SHA1:
- 977fdc48d7f946066e3270de2df57ff8bbf1977b 8625 main/binary-amd64/Packages
- 4396de13555a4e598320790a4aedb9bf49018d2e 3362 main/binary-amd64/Packages.gz
+ 08736797b0c0c87b601c1d59c1202b6e49aecc42 8633 main/binary-amd64/Packages
+ a4583da484ab36cd1bfd452a3e7df3c47069b43b 3374 main/binary-amd64/Packages.gz
  3106bb011af49dd86f808ed3ad1f3d99588c1d9a 128 main/binary-amd64/Release
  8d0adc63cfdc545573154ce2e2721e42a3ea186d 7980 previous/binary-amd64/Packages
  5713e76c469329d89350007e9d004ff80024e143 3146 previous/binary-amd64/Packages.gz
  c03f694c09c9638a53decede880199fa1bed7056 132 previous/binary-amd64/Release
 SHA256:
- ac6784a9dd332680b6fd278781bed88ce47b997947e28502925adee8a654edba 8625 main/binary-amd64/Packages
- 52058856c7dc25ccfb25c257c2fcaed398042f69b759c9737f5070057218caae 3362 main/binary-amd64/Packages.gz
+ 04fd60d817530274abd674c8391ef5307cf33955d6ffac7708432ddf5f51794d 8633 main/binary-amd64/Packages
+ fb63c6108078004c18fbed73c8a92b958256654eeae4e72abd9d89912dc130fe 3374 main/binary-amd64/Packages.gz
  d1d8b598aef931fdb76473e12997a9063ba3c1693c38f97a1e4c39a84ff9a742 128 main/binary-amd64/Release
  1042d534560a0d14825b3c64729f608d4dcd6cfd4625ae9409eb460261400630 7980 previous/binary-amd64/Packages
  6cd0bb16dd5fb0c4766b2c7052034f618dfdc58c4853fd177a30b171186cef9b 3146 previous/binary-amd64/Packages.gz
